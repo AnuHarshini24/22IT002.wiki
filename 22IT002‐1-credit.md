@@ -11,5 +11,12 @@ AnuHarshini24
 ![Screenshot 2025-02-23 120007](https://github.com/user-attachments/assets/a1df498c-0e98-43f1-bc02-a5bea10df1cd)
 
 
+5) created git init
+
+![Screenshot 2025-02-23 123657](https://github.com/user-attachments/assets/57fcc838-9c3c-4aa4-8bcd-055e4d4a0df1)
+
+6)
+
+
 
 
