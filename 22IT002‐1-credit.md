@@ -10,12 +10,20 @@ AnuHarshini24
 
 ![Screenshot 2025-02-23 120007](https://github.com/user-attachments/assets/a1df498c-0e98-43f1-bc02-a5bea10df1cd)
 
+4) Created docker account
+
+![Screenshot 2025-02-23 124420](https://github.com/user-attachments/assets/51daa9f9-6c48-4426-98da-3dff000b2535)
+
 
 5) created git init
 
 ![Screenshot 2025-02-23 123657](https://github.com/user-attachments/assets/57fcc838-9c3c-4aa4-8bcd-055e4d4a0df1)
 
-6)
+
+6)Created text document
+
+![Screenshot 2025-02-23 124600](https://github.com/user-attachments/assets/2d73108f-4714-4930-84d5-1faf78f896e0)
+
 
 
 
