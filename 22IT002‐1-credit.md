@@ -25,6 +25,14 @@ AnuHarshini24
 ![Screenshot 2025-02-23 124600](https://github.com/user-attachments/assets/2d73108f-4714-4930-84d5-1faf78f896e0)
 
 
+7)created git add and git commit
+
+![Screenshot 2025-02-23 125842](https://github.com/user-attachments/assets/05638786-4cd6-4819-af7d-41b4116ecbfd)
+
+
+
+
+
 
 
 
