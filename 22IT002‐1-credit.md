@@ -1,4 +1,4 @@
-1) Git installation
+``1) Git installation
 
 ![Screenshot 2025-02-23 115604](https://github.com/user-attachments/assets/91def9ee-291a-4225-9a4a-bbf6cf492d91)
 
@@ -28,6 +28,8 @@ AnuHarshini24
 7)created git add and git commit
 
 ![Screenshot 2025-02-23 125842](https://github.com/user-attachments/assets/05638786-4cd6-4819-af7d-41b4116ecbfd)
+
+
 
 
 
