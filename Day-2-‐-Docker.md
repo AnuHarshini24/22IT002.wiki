@@ -34,6 +34,10 @@
 
 ![Screenshot 2025-03-01 114406](https://github.com/user-attachments/assets/557c6878-6967-44ad-a6ed-a8de88f7c4ae)
 
+10) Docker rm container id
+
+![Screenshot 2025-03-01 114939](https://github.com/user-attachments/assets/74e13361-f69a-484e-a2d2-c8401a12aa7a)
+
 
 
 
