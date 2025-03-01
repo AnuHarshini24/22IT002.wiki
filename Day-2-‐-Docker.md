@@ -58,6 +58,18 @@
 
 ![Screenshot 2025-03-01 121321](https://github.com/user-attachments/assets/2d2b823c-85de-40c9-acab-addd47b2a918)
 
+16) docker run -d -p 80:80 docker/getting-started
+
+![Screenshot 2025-03-01 122925](https://github.com/user-attachments/assets/ecc411b6-36fc-4993-aa53-8131776e97ad)
+
+17) localhost:80
+
+![Screenshot 2025-03-01 123213](https://github.com/user-attachments/assets/6d93caf2-ee22-4c09-af07-9c150984d68a)
+
+
+
+
+
 
 
 
