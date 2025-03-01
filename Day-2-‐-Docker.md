@@ -26,7 +26,11 @@
 
 ![Screenshot 2025-03-01 112543](https://github.com/user-attachments/assets/dc6e936d-8134-482e-ba3c-54c0b0f3c6aa)
 
+8) Docker run hello-world
 
+![Screenshot 2025-03-01 113428](https://github.com/user-attachments/assets/da18f51b-3418-42f3-859a-bc63a3b813f6)
+
+9) 
 
 
 
