@@ -30,7 +30,10 @@
 
 ![Screenshot 2025-03-01 113428](https://github.com/user-attachments/assets/da18f51b-3418-42f3-859a-bc63a3b813f6)
 
-9) 
+9) Docker container ls and ps -a
+
+![Screenshot 2025-03-01 114406](https://github.com/user-attachments/assets/557c6878-6967-44ad-a6ed-a8de88f7c4ae)
+
 
 
 
