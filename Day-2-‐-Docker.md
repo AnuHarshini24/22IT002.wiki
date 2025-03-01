@@ -74,6 +74,27 @@
 
 ![Screenshot 2025-03-01 140049](https://github.com/user-attachments/assets/73a429a4-e0c7-4387-ac16-5ea079ac0ec5)
 
+20) python -V
+
+![Screenshot 2025-03-01 145130](https://github.com/user-attachments/assets/1d4e3592-ef5f-4a17-8e57-616364c30086)
+
+21) pip install flask
+
+![Screenshot 2025-03-01 145142](https://github.com/user-attachments/assets/4f0d023d-e9cc-4524-8985-d74eb7d25f75)
+
+22) python hello-world.py
+
+![Screenshot 2025-03-01 145117](https://github.com/user-attachments/assets/16c3ca5a-9a3c-4f7c-9f01-d739512b9b30)
+
+23) localhost http://127.0.0.1:5000
+
+![Screenshot 2025-03-01 145153](https://github.com/user-attachments/assets/617b6c33-3a57-4f74-8338-0cca76d58b19)
+
+24) http://127.0.0.1:5000/getdetails
+
+![Screenshot 2025-03-01 145209](https://github.com/user-attachments/assets/75497e73-9ed2-4c0d-bc18-f5e17878d10c)
+
+
 
 
 
