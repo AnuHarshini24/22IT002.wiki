@@ -46,6 +46,23 @@
 
 ![Screenshot 2025-03-01 120453](https://github.com/user-attachments/assets/c8403630-cd7f-4ba4-8f6e-6cb9df737012)
 
+13) docker run docker/getting-started
+
+![Screenshot 2025-03-01 121350](https://github.com/user-attachments/assets/e4a08d11-5512-41aa-8448-355cfb295adb)
+
+14) docker run -d docker/getting-started
+
+![Screenshot 2025-03-01 121249](https://github.com/user-attachments/assets/262b3d48-6277-42a3-b570-4376ca4e9d9b)
+
+15) docker ps
+
+![Screenshot 2025-03-01 121321](https://github.com/user-attachments/assets/2d2b823c-85de-40c9-acab-addd47b2a918)
+
+
+
+
+
+
 
 
 
