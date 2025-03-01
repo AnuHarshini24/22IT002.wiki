@@ -10,3 +10,24 @@
 
 ![Screenshot 2025-03-01 105240](https://github.com/user-attachments/assets/a26b0154-7175-4da7-a5b7-7bed4f17913d)
 
+4) Downloaded docker images
+
+![Screenshot 2025-03-01 111354](https://github.com/user-attachments/assets/b6f64730-38dd-4149-ad5d-77e306da96c6)
+
+5) Docker pull hello-world
+
+![Screenshot 2025-03-01 112353](https://github.com/user-attachments/assets/30e9d398-7757-4dd6-b46b-88c0e48a87c5)
+
+6) Docker pulled images
+
+![Screenshot 2025-03-01 112408](https://github.com/user-attachments/assets/0b83c0d9-6d72-4272-9fbe-654d2faf4071)
+
+7) Images deleted
+
+![Screenshot 2025-03-01 112543](https://github.com/user-attachments/assets/dc6e936d-8134-482e-ba3c-54c0b0f3c6aa)
+
+
+
+
+
+
