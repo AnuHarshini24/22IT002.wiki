@@ -66,7 +66,17 @@
 
 ![Screenshot 2025-03-01 123213](https://github.com/user-attachments/assets/6d93caf2-ee22-4c09-af07-9c150984d68a)
 
-18)
+18) Docker login
+
+![Screenshot 2025-03-01 135936](https://github.com/user-attachments/assets/c6dce3d7-7745-44cb-b801-d53dc0bd4826)
+
+19) Docker logout
+
+![Screenshot 2025-03-01 140049](https://github.com/user-attachments/assets/73a429a4-e0c7-4387-ac16-5ea079ac0ec5)
+
+
+
+
 
 
 
