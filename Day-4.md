@@ -6,4 +6,12 @@
 
 ![Screenshot 2025-03-08 121637](https://github.com/user-attachments/assets/05d0d774-1a7a-4500-862e-2002430210e1)
 
+3) Created pipeline
+
+![Screenshot 2025-03-08 125630](https://github.com/user-attachments/assets/f1ecff44-fbc3-4761-a647-f8f1078ada0e)
+
+![Screenshot 2025-03-08 125714](https://github.com/user-attachments/assets/a01a75a1-bfc4-4489-a2f9-9fedfdf24c28)
+
+
+
 
