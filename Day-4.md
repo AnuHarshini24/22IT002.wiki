@@ -1,3 +1,4 @@
 1) Run ml-model.py
 
-![Screenshot 2025-03-08 115638](https://github.com/user-attachments/assets/f358ac2b-40a7-45ee-80b2-c66b3246004a)
+![Screenshot 2025-03-08 120040](https://github.com/user-attachments/assets/4d1d020a-410a-466c-b5a5-a58b48e2d903)
+
