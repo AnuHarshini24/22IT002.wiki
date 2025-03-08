@@ -12,6 +12,11 @@
 
 ![Screenshot 2025-03-08 125714](https://github.com/user-attachments/assets/a01a75a1-bfc4-4489-a2f9-9fedfdf24c28)
 
+4) create docker-pipeline.yml
+
+<img width="959" alt="image" src="https://github.com/user-attachments/assets/b5c7bb0f-e771-4304-81b9-6232b08426ec" />
+
+
 
 
 
